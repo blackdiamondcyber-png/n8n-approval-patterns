@@ -28,7 +28,7 @@ jobs:
       PSQL: psql -v ON_ERROR_STOP=1 -X -q -h localhost -U postgres -d postgres
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Load the tables, minting, and audit trigger
         run: |
@@ -74,7 +74,7 @@ jobs:
       PSQL: psql -v ON_ERROR_STOP=1 -X -q -h localhost -U postgres -d postgres
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Load the tables, minting, and audit trigger
         run: |
